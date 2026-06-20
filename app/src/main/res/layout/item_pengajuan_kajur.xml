@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/bg_card">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvNamaPemohon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nama Dosen/Pegawai"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary_dark"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:id="@+id/tvNipPemohon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NIP: 19800000000000000"
+                    android:textColor="@color/text_light_grey"
+                    android:textSize="13sp"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvJenisCuti"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cuti Tahunan"
+                android:textStyle="bold"
+                android:textColor="@color/primary_blue"
+                android:textSize="14sp"
+                android:background="@color/bg_grey_light"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"/>
+        </LinearLayout>
+
+        <!-- Label MENDESAK - tampil jika is_urgent=true -->
+        <TextView
+            android:id="@+id/tvLabelMendesak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠ MENDESAK"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:background="#BA1A1A"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:layout_marginTop="8dp"
+            android:visibility="gone"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/bg_grey_light"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvTanggalCuti"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="24 Mei 2026 - 28 Mei 2026 (5 Hari)"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvAlasan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alasan: Urusan Keluarga mendesak"
+            android:textColor="@color/text_grey"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2"
+                android:layout_marginBottom="8dp">
+
+                <Button
+                    android:id="@+id/btnLihatLampiran"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Lihat Bukti"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#D1E4FF"
+                    android:textColor="#004A77"
+                    android:layout_marginEnd="6dp"
+                    android:visibility="gone"
+                    style="?attr/materialButtonStyle" />
+
+                <Button
+                    android:id="@+id/btnTolak"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Tolak"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#FFEBEE"
+                    android:textColor="#BA1A1A"
+                    android:layout_marginStart="6dp"
+                    style="?attr/materialButtonStyle" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <Button
+                    android:id="@+id/btnVerifikasi"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Teruskan ke Kajur"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#0A3D62"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="6dp"
+                    android:visibility="gone"
+                    style="?attr/materialButtonStyle" />
+
+                <Button
+                    android:id="@+id/btnSetujui"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Setujui"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#E8F5E9"
+                    android:textColor="#006D3F"
+                    android:layout_marginStart="6dp"
+                    style="?attr/materialButtonStyle" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+
+

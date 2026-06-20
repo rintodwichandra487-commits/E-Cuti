@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#F2F3F5">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <CheckBox
+                android:id="@+id/cbPilihCuti"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:visibility="gone"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvJenisCuti"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Jenis Cuti"
+                    android:textStyle="bold"
+                    android:textColor="#002743"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:id="@+id/tvAlasan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Alasan Cuti"
+                    android:textColor="#42474E"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvKuotaCuti"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sisa Kuota: -"
+                    android:textColor="#A86C00"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:layout_marginTop="4dp"
+                    android:visibility="gone"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Status"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E2E2E6"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvTanggalCuti"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DD MMM YYYY - DD MMM YYYY"
+            android:textColor="#1A1C1E"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvKeteranganTolak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alasan penolakan..."
+            android:textColor="#BA1A1A"
+            android:textSize="13sp"
+            android:layout_marginTop="8dp"
+            android:visibility="gone"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="18dp">
+
+            <Button
+                android:id="@+id/btnUnduhPDF"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Unduh Surat PDF"
+                android:textAllCaps="false"
+                android:backgroundTint="#8AF5B2"
+                android:textColor="#006D3F"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnLihatLampiran"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lihat Bukti"
+                android:textAllCaps="false"
+                android:backgroundTint="#D1E4FF"
+                android:textColor="#004A77"
+                android:visibility="gone"
+                android:layout_marginStart="8dp" />
+
+            <Button
+                android:id="@+id/btnVerifikasiCuti"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Verifikasi (Teruskan ke Kajur)"
+                android:textAllCaps="false"
+                android:backgroundTint="#0A3D62"
+                android:textColor="#FFFFFF"
+                android:visibility="gone"
+                android:layout_marginStart="8dp" />
+
+            <Button
+                android:id="@+id/btnTolakCuti"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tolak"
+                android:textAllCaps="false"
+                android:backgroundTint="#FFCDD2"
+                android:textColor="#C62828"
+                android:visibility="gone"
+                android:layout_marginStart="8dp" />
+
+            <Button
+                android:id="@+id/btnBatalCuti"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Batalkan"
+                android:textAllCaps="false"
+                android:backgroundTint="#FFCDD2"
+                android:textColor="#C62828"
+                android:visibility="gone"
+                android:layout_marginStart="8dp" />
+
+            <Button
+                android:id="@+id/btnPerbaikiCuti"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Perbaiki"
+                android:textAllCaps="false"
+                android:backgroundTint="#FFF9C4"
+                android:textColor="#FBC02D"
+                android:visibility="gone"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+
+

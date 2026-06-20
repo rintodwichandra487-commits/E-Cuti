@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#EEF1F4"
+        android:pathData="M60,10 C32.4,10 10,32.4 10,60 C10,87.6 32.4,110 60,110 C87.6,110 110,87.6 110,60 C110,32.4 87.6,10 60,10 Z" />
+
+    <!-- Folder body -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M38,50 L38,80 Q38,83 41,83 L79,83 Q82,83 82,80 L82,55 Q82,52 79,52 L59,52 L55,47 Q54,45 52,45 L41,45 Q38,45 38,48 Z" />
+
+    <!-- Folder tab -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M41,45 L55,45 L59,52 L38,52 L38,48 Q38,45 41,45 Z" />
+
+    <!-- X mark (empty indicator) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M52,60 L68,76 M68,60 L52,76"
+        android:strokeLineCap="round" />
+</vector>

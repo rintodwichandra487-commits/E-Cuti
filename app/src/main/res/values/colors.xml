@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="blue">#0A3D62</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_blue">#0A3D62</color>
+    <color name="primary_dark">#002743</color>
+    <color name="text_dark">#1A1C1E</color>
+    <color name="text_grey">#42474E</color>
+    <color name="text_light_grey">#72777F</color>
+    <color name="bg_main">#F5F7FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_grey_light">#EEF1F4</color>
+    <color name="bg_upload">#F3F3F7</color>
+    <color name="color_error">#BA1A1A</color>
+    <color name="color_accent">#FFD700</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="bg_pending">#FFF9C4</color>
+    <color name="text_pending">#593100</color>
+    <color name="bg_approved">#C8E6C9</color>
+    <color name="text_approved">#1B5E20</color>
+    <color name="bg_rejected">#FFCDD2</color>
+    <color name="text_rejected">#B71C1C</color>
+    <color name="bg_verified">#E3F2FD</color>
+    <color name="text_verified">#0A3D62</color>
+
+    <color name="success_dark">#006D3F</color>
+    <color name="divider">#E2E2E6</color>
+    <color name="banner_subtext">#B0C4DE</color>
+</resources>

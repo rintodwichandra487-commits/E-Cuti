@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#FFFFFF"
+    android:padding="16dp"
+    android:layout_marginBottom="2dp"
+    android:elevation="1dp">
+
+    <!-- Dot indikator belum dibaca -->
+    <View
+        android:id="@+id/viewUnreadDot"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_gravity="top"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="12dp"
+        android:background="#0A3D62"
+        android:visibility="gone"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvNotifJudul"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Judul Notifikasi"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#002743"/>
+
+        <TextView
+            android:id="@+id/tvNotifPesan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pesan notifikasi tampil di sini."
+            android:textSize="13sp"
+            android:textColor="#42474E"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvNotifWaktu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00 Jan 0000, 00:00"
+            android:textSize="11sp"
+            android:textColor="#72777F"
+            android:layout_marginTop="6dp"/>
+
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/btnDeleteNotif"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center_vertical"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@android:drawable/ic_menu_delete"
+        android:contentDescription="Hapus Notifikasi"
+        android:tint="#BA1A1A"/>
+
+</LinearLayout>
+
+

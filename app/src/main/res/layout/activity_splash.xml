@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/bg_splash_gradient">
+
+    <!-- App Logo Circle Container -->
+    <FrameLayout
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginBottom="32dp">
+
+        <ImageView
+            android:layout_width="83dp"
+            android:layout_height="77dp"
+            android:layout_gravity="center"
+            android:src="@drawable/logo_mi" />
+
+    </FrameLayout>
+
+    <!-- App Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="E-Cuti"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:letterSpacing="0.05"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MI Politeknik Negeri Sriwijaya"
+        android:textSize="14sp"
+        android:textColor="#B3FFFFFF"
+        android:layout_marginTop="8dp"
+        android:letterSpacing="0.02"/>
+
+    <!-- Tagline -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manajemen Cuti Pegawai &amp; Dosen"
+        android:textSize="12sp"
+        android:textColor="#80FFFFFF"
+        android:layout_marginTop="4dp"/>
+
+    <!-- Progress indicator at bottom -->
+    <ProgressBar
+        android:id="@+id/splashProgressBar"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="80dp"
+        android:indeterminateTint="#FFFFFF"
+        style="?android:attr/progressBarStyleSmall"/>
+
+</LinearLayout>
+
+

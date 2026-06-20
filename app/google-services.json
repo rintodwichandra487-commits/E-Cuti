@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "150235861398",
+    "project_id": "ecuti-polsri",
+    "storage_bucket": "ecuti-polsri.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150235861398:android:d57f5dd88146b413a7cdb7",
+        "android_client_info": {
+          "package_name": "com.example.e_cuti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUgCMFWIAKwgk9gmX6FxfWHRRFPmrdVDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

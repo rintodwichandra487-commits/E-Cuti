@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A smooth, curving blue line resolving gently into a single, stationary solid dot. -->
+    <path
+        android:pathData="M30,70 C40,70 45,35 55,35 C65,35 70,55 80,55"
+        android:strokeColor="#1976D2"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Stationary solid dot -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M86,55 A3,3 0 1,1 80,55 A3,3 0 1,1 86,55" />
+</vector>

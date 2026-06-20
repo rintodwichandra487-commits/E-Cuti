@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F9FD">
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefreshRiwayat"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingBottom="16dp">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/logo_mi"
+                    android:background="#E8E8EB"
+                    android:padding="6dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:paddingStart="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="E-Cuti MI Polsri"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#002743" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Kelola dan pantau status cuti Anda"
+                        android:textSize="12sp"
+                        android:textColor="#72777F" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:id="@+id/tvTitleRiwayat"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Riwayat Pengajuan"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="#002743" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnExportCsv"
+                    style="@style/Widget.MaterialComponents.Button.TextButton.Icon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Export"
+                    android:textAllCaps="false"
+                    android:textColor="#006D3F"
+                    android:visibility="gone"
+                    app:icon="@drawable/ic_history"
+                    app:iconTint="#006D3F" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pantau semua status pengajuan cuti"
+                android:textSize="14sp"
+                android:textColor="#42474E"
+                android:layout_marginBottom="16dp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnFilterSemua"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Semua"
+                        android:textAllCaps="false"
+                        android:backgroundTint="#002743"
+                        android:textColor="#FFFFFF" />
+
+                    <Button
+                        android:id="@+id/btnFilterTahunan"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cuti Tahunan"
+                        android:textAllCaps="false"
+                        android:backgroundTint="#E8E8EB"
+                        android:textColor="#42474E"
+                        android:layout_marginStart="8dp" />
+
+                    <Button
+                        android:id="@+id/btnFilterSakit"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cuti Sakit"
+                        android:textAllCaps="false"
+                        android:backgroundTint="#E8E8EB"
+                        android:textColor="#42474E"
+                        android:layout_marginStart="8dp" />
+
+                    <Button
+                        android:id="@+id/btnFilterMenunggu"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Menunggu"
+                        android:textAllCaps="false"
+                        android:backgroundTint="#E8E8EB"
+                        android:textColor="#42474E"
+                        android:layout_marginStart="8dp" />
+
+                    <Button
+                        android:id="@+id/btnFilterDisetujui"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Disetujui"
+                        android:textAllCaps="false"
+                        android:backgroundTint="#E8E8EB"
+                        android:textColor="#42474E"
+                        android:layout_marginStart="8dp" />
+
+                    <Button
+                        android:id="@+id/btnFilterDitolak"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ditolak"
+                        android:textAllCaps="false"
+                        android:backgroundTint="#E8E8EB"
+                        android:textColor="#42474E"
+                        android:layout_marginStart="8dp" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:id="@+id/llRiwayatContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+            </LinearLayout>
+
+        </LinearLayout>
+        </ScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+
+
+</RelativeLayout>
+
+
